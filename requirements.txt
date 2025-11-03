@@ -1,1 +1,6 @@
 streamlit
+pandas 
+plotly 
+psycopg2-binary 
+folium 
+streamlit-folium
